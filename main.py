@@ -70,3 +70,7 @@ for column, label in STATS.items():
     line = ask_number(f"Line for {label}: ")
     over = over_percentage(sample, column, line)
     print(f"  {label}: over {line} = {over:.0f}%, under = {100 - over:.0f}%")
+
+
+if __name__ == "__main__":
+    main()
